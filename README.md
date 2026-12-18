@@ -15,7 +15,7 @@ Autor: Griselda Melani Mamani ramirez
 Semestre IV semestre
 
 
-<p>Aprende a programar este sistema de ventas grissell en PHP y MySQL MVC</p>
+<p>Aprende a programar este sistema de ventas grissell sport en PHP y MySQL MVC</p>
 
  DESCRIPCION DEL SISTEMA
  
