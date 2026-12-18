@@ -49,8 +49,6 @@ Centralizar la gestión de clientes y ventas: Mantener un registro ordenado de c
 
 Generar reportes para la toma de decisiones: Proveer resúmenes claros de ventas diarias o por periodo, productos más vendidos y rotación de tallas, permitiendo evaluar el desempeño del negocio y planificar la reposición de mercadería.
 
-# ▶️ CURSO COMPLETO EN YOUTUBE ▶️
-<p>Aprende a programar este sistema de ventas en PHP y MySQL MVC</p>
 
 # ▶️ INSTALACIÓN
 <p>1 - Copie o mueva la carpeta VENTAS a su servidor local o remoto</p>
